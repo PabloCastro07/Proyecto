@@ -1,0 +1,28 @@
+{
+  "users": [
+    {
+      "user": "Administrador Uno",
+      "password": "admin",
+      "role": "admin",
+      "session": false
+    },
+    {
+      "user": "Supervisor Uno",
+      "password": "super",
+      "role": "supervisor",
+      "session": false
+    },
+    {
+      "user": "Viewer Uno",
+      "password": "view",
+      "role": "viewer",
+      "session": false
+    },
+    {
+      "user": "pablo",
+      "password": "0000",
+      "role": "admin",
+      "session": false
+    }
+  ]
+}

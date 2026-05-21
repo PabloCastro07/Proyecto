@@ -1,0 +1,36 @@
+{
+  "contracts": [
+    {
+      "number": "C-1001",
+      "contractor": "Ana Torres",
+      "object": "Mantenimiento de equipos",
+      "start": "01/02/2026",
+      "end": "01/05/2026",
+      "value": 3500000.0,
+      "supervisor": "Carlos Mejía",
+      "status": "ACTIVO",
+      "email": "ana.torres@example.com",
+      "trackings": [
+        {
+          "id": 1,
+          "date": "15/02/2026",
+          "desc": "Revisión inicial",
+          "progress": 10,
+          "obs": "Sin novedades"
+        }
+      ]
+    },
+    {
+      "number": "057",
+      "contractor": "Pablo",
+      "object": "Proyecto",
+      "start": "20/05/2026",
+      "end": "20/05/2030",
+      "value": 13500000.0,
+      "supervisor": "Julián Barrero",
+      "status": "ACTIVO",
+      "email": "pablo@gmail.com",
+      "trackings": []
+    }
+  ]
+}
